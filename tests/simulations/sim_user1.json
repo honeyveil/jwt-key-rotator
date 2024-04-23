@@ -1,0 +1,47 @@
+{
+    "num_loops": 5,
+    "user": {
+        "username": "ricksanchez",
+        "password": "WubbaLubbaDubDub",
+        "email": "briancurnutt@live.com",
+        "alias": "user1",
+        "unique": true
+    },
+    "sim_requests": [
+        {
+            "name": "login",
+            "data": "user"
+        },
+        {
+            "name": "prepare",
+            "unique_names": true,
+            "file": "./simulations/{}/prepare1.json"
+        },
+        {
+            "name": "train",
+            "unique_names": true,
+            "file": "./simulations/{}/train1.json"
+        },
+        {
+            "name": "getjob",
+            "pk": "lasttrain"
+        },
+        {
+            "name": "getjobresult",
+            "pk": "lasttrain"
+        },
+        {
+            "name": "recentjobs",
+            "pk": "lasttrain"
+        },
+        {
+            "name": "recentresults",
+            "pk": "lasttrain"
+        },
+        {
+            "name": "train",
+            "unique_names": true,
+            "file": "./simulations/{}/train1.json"
+        }
+    ]
+}
